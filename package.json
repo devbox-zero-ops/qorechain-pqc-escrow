@@ -1,0 +1,28 @@
+{
+  "name": "qorechain-pqc-escrow",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Post-Quantum Milestone Escrow dApp & CLI verifier on QoreChain Diana EVM using ML-DSA-87 precompiles.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.mjs",
+    "verify:cli": "node cli/escrow-verify.mjs"
+  },
+  "dependencies": {
+    "@qorechain/sdk": "^0.14.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "network": "qorechain-diana",
+  "evmChainId": 9800,
+  "evmRpc": "https://evm-testnet.qore.host",
+  "deployer": {
+    "qor": "qor1j9gj92ffkmud24p4uzszexhqnuy0dq9sf5ymwp",
+    "evm": "0x915122A929b6f8d55435E0a02C9aE09F08F680b0",
+    "pqcRegistered": true,
+    "pqcAlgorithmId": 1
+  },
+  "evmWindowTx": {
+    "txHash": "BD9B1DFA1943334C9A21C35E0A6444A7CA2D352DD3C9549A5186AC70659A75C8",
+    "height": 10820685,
+    "blocks": 1200,
+    "maxTxs": 10,
+    "maxValue": "5000000",
+    "nativeOnly": false
+  },
+  "contract": {
+    "name": "QoreEscrowPQC",
+    "address": "0x720a8ea1c9220e740d847a8ad59870d31bd14962",
+    "deployTxHash": "0x01ccf2a84e66d401ca028739d771059d60b2f31aa12233bfe2fc6b0a77fb5f31",
+    "deployBlock": 10820688,
+    "evmVersion": "paris"
+  },
+  "createEscrowTx": {
+    "escrowId": "1",
+    "beneficiary": "0x915122A929b6f8d55435E0a02C9aE09F08F680b0",
+    "amountWei": "20000000000000000",
+    "amountQor": "0.02",
+    "milestoneHash": "0x5fe39bb336967c45bcefa1b4c71c7387f7a0d16de8c4dcbf94a90ea1932dc7d4",
+    "txHash": "0x78f1571f37e31de084b2a9cd6b7df527082178f1fbf5d6f2dcf3c0aca4e37137",
+    "block": 10820690
+  },
+  "forgedSignatureSimulation": {
+    "signature": "0xdeadbeef",
+    "reverted": true,
+    "error": "InvalidPQCSignature (The contract function \"releaseWithPQC\" reverted.)"
+  },
+  "pqcReleaseVerification": {
+    "action": "RELEASE",
+    "actionMessageHex": "0x514f52455f455343524f575f5051435f56317c0000000000000000000000000000000000000000000000000000000000002648720a8ea1c9220e740d847a8ad59870d31bd14962000000000000000000000000000000000000000000000000000000000000000152454c454153450000000000000000915122a929b6f8d55435e0a02c9ae09f08f680b000000000000000000000000000000000000000000000000000470de4df820000",
+    "mlDsaSignatureLengthBytes": 4627,
+    "precompilePqcVerifyEthCall": true,
+    "txHash": "0x800e26e33c18bb1d04c63842fea41156ed308a8ec780d3c841e574fb89176e7c",
+    "block": 10820692,
+    "finalEscrowClosed": true,
+    "finalEscrowNonce": "1"
+  },
+  "verifiedAt": "2026-11-27T01:16:48.360Z"
+}
